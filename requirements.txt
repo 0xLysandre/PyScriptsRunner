@@ -1,0 +1,6 @@
+# PyScriptsRunner
+# No external dependencies - uses only Python standard library (tkinter).
+# Ensure your Python installation includes tkinter:
+#   - Debian/Ubuntu: sudo apt install python3-tk
+#   - Fedora: sudo dnf install python3-tkinter
+#   - macOS/Windows: included by default
